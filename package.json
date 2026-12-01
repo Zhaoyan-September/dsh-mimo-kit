@@ -7,7 +7,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/your-name/dsh-mimo-kit.git"
+    "url": "git+https://github.com/Zhaoyan-September/dsh-mimo-kit.git"
   },
   "exports": {
     ".": "./src/index.js",

@@ -7,7 +7,7 @@ One Xiaomi MiMo API key unlocks three tools in DeepSeek Harness — speech-to-te
 ## Quick start · 快速开始
 
 ```bash
-dsh plugin add github:Zhaoyan-September/dsh-mimo-kit   # owner: TODO before publishing
+dsh plugin add github:Zhaoyan-September/dsh-mimo-kit
 # or from a local checkout:
 dsh plugin add file:D:/path/to/dsh-mimo-kit
 ```

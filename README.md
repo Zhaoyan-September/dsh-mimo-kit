@@ -1,5 +1,8 @@
 # dsh-mimo-kit
 
+> **Mission**: built, maintained and continuously extended for users running the Xiaomi MiMo API inside DSH — use the DSH plugin ecosystem to its fullest while unlocking everything MiMo's models can do. Whatever one API key can open, this kit covers.
+
+
 **MiMo single-key toolkit for DeepSeek Harness.** Three tools — `mimo_asr`, `mimo_tts`, `mimo_batch` — powered by one Xiaomi MiMo API key that DSH already has. No extra keys, no manual key typing.
 
 [中文文档](README.zh.md) · [Capability white paper](docs/CAPABILITIES.md) · [Marketplace details](docs/DETAIL.md) · [Changelog](CHANGELOG.md)

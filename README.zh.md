@@ -1,5 +1,8 @@
 # dsh-mimo-kit
 
+> **定位**：为在 DSH 中使用小米 MiMo API 的用户开发、维护并持续新增的扩展插件——让你在 DSH 插件生态里直接用起来，同时把 MiMo 本身出色的模型能力补齐到位：凡是一个 API Key 能解锁的，这里都覆盖。
+
+
 **MiMo 单 key 工具箱（DeepSeek Harness 插件）。** 三个工具 —— `mimo_asr`、`mimo_tts`、`mimo_batch` —— 全部只用你已有的那一个小米 MiMo API Key。不加别的 key，也不用手动填 key。
 
 [English](README.md) · [能力白皮书](docs/CAPABILITIES.md) · [市场详情页](docs/DETAIL.md) · [更新日志](CHANGELOG.md)

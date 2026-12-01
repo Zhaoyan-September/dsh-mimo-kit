@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "MiMo kit: ASR / TTS / Batch",
-    "description": "Adds three tools powered by one Xiaomi MiMo API key, reusing the credential already configured in DSH. `mimo_asr` transcribes local wav/mp3 files verbatim (¥0.5/hour of audio). `mimo_tts` turns text into speech with preset voices, voice cloning from a reference clip, or voices invented from a description (all limited-time free). `mimo_batch` submits, polls and collects MiMo Batch inference jobs at 50% of realtime pricing. Nothing to configure when Settings > Models already has a MiMo provider: the kit discovers it, and never stores the key itself. Without a key the tools report where to configure one instead of failing opaquely.",
+    "description": "Built and maintained for users running the Xiaomi MiMo API in DSH: get the most out of MiMo's capable models without leaving the DSH plugin ecosystem — whatever one API key can unlock, this kit covers. Adds three tools powered by one Xiaomi MiMo API key, reusing the credential already configured in DSH. `mimo_asr` transcribes local wav/mp3 files verbatim (¥0.5/hour of audio). `mimo_tts` turns text into speech with preset voices, voice cloning from a reference clip, or voices invented from a description (all limited-time free). `mimo_batch` submits, polls and collects MiMo Batch inference jobs at 50% of realtime pricing. Nothing to configure when Settings > Models already has a MiMo provider: the kit discovers it, and never stores the key itself. Without a key the tools report where to configure one instead of failing opaquely.",
     "detail": "docs/DETAIL.md"
   }
 }

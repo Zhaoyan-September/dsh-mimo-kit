@@ -1,0 +1,17 @@
+# dsh-mimo-kit: the `mimo_asr`, `mimo_tts` and `mimo_batch` tools, configured in Settings > MiMo kit.
+#
+# The entry id `mimo-kit` is also the settings namespace the client page edits.
+#
+# `config` lists every field the Settings page may write. All defaults favour
+# automatic discovery: with the fields left empty the kit finds the MiMo
+# credential already configured on Settings > Models, then environment
+# variables, then `.env` files. Nothing here is a deployment lock.
+- insert:
+    - id: mimo-kit
+      name: 'dsh-mimo-kit'
+      config:
+        provider: ''
+        apiKeyEnv: ''
+        baseURL: https://api.xiaomimimo.com/v1
+        batchRegion: ''
+        timeoutSeconds: 600

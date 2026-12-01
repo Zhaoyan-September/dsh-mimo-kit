@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="Segoe UI, PingFang SC, Microsoft YaHei, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f1c2e"/>
+      <stop offset="1" stop-color="#13293d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#37b6ff"/>
+      <stop offset="1" stop-color="#4ce0b3"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1120" cy="80" r="180" fill="#37b6ff" opacity="0.07"/>
+  <circle cx="60" cy="580" r="150" fill="#4ce0b3" opacity="0.06"/>
+
+  <!-- header -->
+  <text x="72" y="108" font-size="58" font-weight="700" fill="#ffffff">dsh-mimo-kit</text>
+  <text x="74" y="156" font-size="24" fill="#9fc3dd">MiMo single-key toolkit for DeepSeek Harness · 单 key 全家桶</text>
+  <rect x="74" y="182" width="380" height="6" rx="3" fill="url(#accent)"/>
+
+  <!-- three tool cards -->
+  <g>
+    <rect x="72" y="240" width="330" height="190" rx="16" fill="#ffffff" opacity="0.06"/>
+    <rect x="72" y="240" width="330" height="190" rx="16" fill="none" stroke="#37b6ff" stroke-opacity="0.35"/>
+    <text x="104" y="296" font-size="30" font-weight="700" fill="#37b6ff">mimo_asr</text>
+    <text x="104" y="336" font-size="19" fill="#d7e8f4">语音 → 逐字转写</text>
+    <text x="104" y="368" font-size="19" fill="#d7e8f4">wav / mp3 · 按秒计费</text>
+    <text x="104" y="402" font-size="21" font-weight="700" fill="#4ce0b3">¥0.5 / 小时</text>
+  </g>
+  <g>
+    <rect x="435" y="240" width="330" height="190" rx="16" fill="#ffffff" opacity="0.06"/>
+    <rect x="435" y="240" width="330" height="190" rx="16" fill="none" stroke="#4ce0b3" stroke-opacity="0.4"/>
+    <text x="467" y="296" font-size="30" font-weight="700" fill="#4ce0b3">mimo_tts</text>
+    <text x="467" y="336" font-size="19" fill="#d7e8f4">文本 → 语音合成</text>
+    <text x="467" y="368" font-size="19" fill="#d7e8f4">9 音色 · 克隆 · 设计 · 唱歌</text>
+    <text x="467" y="402" font-size="21" font-weight="700" fill="#4ce0b3">限时免费</text>
+  </g>
+  <g>
+    <rect x="798" y="240" width="330" height="190" rx="16" fill="#ffffff" opacity="0.06"/>
+    <rect x="798" y="240" width="330" height="190" rx="16" fill="none" stroke="#f2b15c" stroke-opacity="0.4"/>
+    <text x="830" y="296" font-size="30" font-weight="700" fill="#f2b15c">mimo_batch</text>
+    <text x="830" y="336" font-size="19" fill="#d7e8f4">批量推理 · JSONL</text>
+    <text x="830" y="368" font-size="19" fill="#d7e8f4">submit / status / result</text>
+    <text x="830" y="402" font-size="21" font-weight="700" fill="#f2b15c">实时价 5 折</text>
+  </g>
+
+  <!-- selling points -->
+  <g font-size="21" fill="#e8f2fa">
+    <rect x="72" y="478" width="250" height="52" rx="26" fill="#37b6ff" opacity="0.14"/>
+    <text x="102" y="511">🔑 One key · 零配置</text>
+    <rect x="342" y="478" width="292" height="52" rx="26" fill="#4ce0b3" opacity="0.12"/>
+    <text x="372" y="511">📊 费用透明 · usage+估价</text>
+    <rect x="654" y="478" width="322" height="52" rx="26" fill="#f2b15c" opacity="0.12"/>
+    <text x="684" y="511">🛡 零依赖 · 仅官方端点</text>
+    <rect x="996" y="478" width="132" height="52" rx="26" fill="#ffffff" opacity="0.08"/>
+    <text x="1024" y="511">MIT</text>
+  </g>
+
+  <!-- footer -->
+  <text x="72" y="586" font-size="17" fill="#7fa3bd">DeepSeek Harness plugin · honest limits documented in CAPABILITIES.md</text>
+</svg>

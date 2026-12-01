@@ -7,7 +7,7 @@
 ## Install
 
 ```bash
-dsh plugin add github:<owner>/dsh-mimo-kit   # owner: TODO before publishing
+dsh plugin add github:Zhaoyan-September/dsh-mimo-kit   # owner: TODO before publishing
 # or from a local checkout:
 dsh plugin add file:D:/path/to/dsh-mimo-kit
 ```
@@ -77,7 +77,7 @@ Full boundary table and roadmap: [docs/CAPABILITIES.md](docs/CAPABILITIES.md).
 
 ## Contributing · Issues
 
-Issues and PRs are welcome at `github:<owner>/dsh-mimo-kit` (TODO before publishing). When filing a bug, please include: the tool name, the exact call, the error text, and your DSH version. Undocumented upstream behaviours are tracked in [docs/CAPABILITIES.md](docs/CAPABILITIES.md) — if MiMo changes them, an issue updating that table is especially appreciated.
+Issues and PRs are welcome at `github:Zhaoyan-September/dsh-mimo-kit` (TODO before publishing). When filing a bug, please include: the tool name, the exact call, the error text, and your DSH version. Undocumented upstream behaviours are tracked in [docs/CAPABILITIES.md](docs/CAPABILITIES.md) — if MiMo changes them, an issue updating that table is especially appreciated.
 
 ## License
 

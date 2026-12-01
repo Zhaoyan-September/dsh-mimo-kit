@@ -7,7 +7,7 @@
 ## 安装
 
 ```bash
-dsh plugin add github:<owner>/dsh-mimo-kit   # owner: 发布前补全
+dsh plugin add github:Zhaoyan-September/dsh-mimo-kit   # owner: 发布前补全
 # 或本地目录安装：
 dsh plugin add file:D:/path/to/dsh-mimo-kit
 ```
@@ -77,7 +77,7 @@ JSONL 每行：`{"custom_id": "request-1", "method": "POST", "url": "/v1/chat/co
 
 ## 贡献 · 反馈
 
-欢迎在 `github:<owner>/dsh-mimo-kit`（发布前补全）提 Issue / PR。报 bug 请附：工具名、完整调用、错误原文、DSH 版本。上游未写明的行为都记录在[能力白皮书](docs/CAPABILITIES.md)里——如果 MiMo 官方变更了这些行为，欢迎提 Issue 更新那张表。
+欢迎在 `github:Zhaoyan-September/dsh-mimo-kit`（发布前补全）提 Issue / PR。报 bug 请附：工具名、完整调用、错误原文、DSH 版本。上游未写明的行为都记录在[能力白皮书](docs/CAPABILITIES.md)里——如果 MiMo 官方变更了这些行为，欢迎提 Issue 更新那张表。
 
 ## 许可
 

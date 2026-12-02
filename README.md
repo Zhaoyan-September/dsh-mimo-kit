@@ -10,10 +10,17 @@
 ## Install
 
 ```bash
-dsh plugin add github:Zhaoyan-September/dsh-mimo-kit
+# from npm (recommended — prebuilt, no allowBuilds prompt):
+dsh plugin add --profile desktop dsh-mimo-kit
+
+# or from GitHub:
+dsh plugin add --profile desktop github:Zhaoyan-September/dsh-mimo-kit
+
 # or from a local checkout:
-dsh plugin add file:D:/path/to/dsh-mimo-kit
+dsh plugin add --profile desktop file:D:/path/to/dsh-mimo-kit
 ```
+
+Or from the DSH GUI: **Plugins → Add plugin**, and paste `dsh-mimo-kit`.
 
 Restart DSH after installing. Then just use the tools — the kit auto-discovers the MiMo provider on Settings > Models.
 

@@ -2,6 +2,17 @@
 
 All notable changes to `dsh-mimo-kit` are documented here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed · 变更
+
+- READMEs (en/zh): install section now lists the npm route first — `dsh plugin add --profile desktop dsh-mimo-kit` — plus the GUI path (**Plugins → Add plugin**), matching how the package is actually distributed since 2026-12-02.
+
+### Added · 新增
+
+- Published to npm as [`dsh-mimo-kit`](https://www.npmjs.com/package/dsh-mimo-kit) (0.1.0, 2026-12-02): prebuilt install, no `allowBuilds` prompt. Verified end-to-end (`npm install` in a clean directory → 10 files, `dsh.bundle.patch`, locale and exports intact).
+- Storefront screenshots declared in `screenshots.json` (`assets/screenshot-1.png`, rendered from `docs/preview.svg`) — market detail pages pick it up on the next nightly build, no PR needed.
+
 ## [0.1.0] — 2026-12-01
 
 First release. 首发版本。

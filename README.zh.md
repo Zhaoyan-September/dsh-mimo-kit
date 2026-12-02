@@ -10,10 +10,17 @@
 ## 安装
 
 ```bash
-dsh plugin add github:Zhaoyan-September/dsh-mimo-kit
+# 从 npm 安装（推荐——预构建，免 allowBuilds 授权弹窗）：
+dsh plugin add --profile desktop dsh-mimo-kit
+
+# 或从 GitHub：
+dsh plugin add --profile desktop github:Zhaoyan-September/dsh-mimo-kit
+
 # 或本地目录安装：
-dsh plugin add file:D:/path/to/dsh-mimo-kit
+dsh plugin add --profile desktop file:D:/path/to/dsh-mimo-kit
 ```
+
+也可以在 DSH 图形界面操作：**插件 → 添加插件**，粘贴 `dsh-mimo-kit`。
 
 安装后重启 DSH，直接用即可——工具箱会自动发现「设置 → 模型」里的 MiMo 提供商。
 

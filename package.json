@@ -1,9 +1,18 @@
 {
   "name": "dsh-mimo-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Xiaomi MiMo single-key toolkit for DeepSeek Harness: audio transcription (ASR), speech synthesis (TTS with voice clone/design), and half-price batch inference. Reuses the MiMo credential already configured in DSH.",
-  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "mimo", "xiaomi", "asr", "tts", "batch"],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "mimo",
+    "xiaomi",
+    "asr",
+    "tts",
+    "batch"
+  ],
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -36,7 +45,9 @@
     "client": {
       "platform": "web",
       "immediately": true,
-      "inject": ["@deepseek-ai/dsh-client-ui-settings"]
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
     }
   }
 }

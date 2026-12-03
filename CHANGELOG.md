@@ -2,7 +2,12 @@
 
 All notable changes to `dsh-mimo-kit` are documented here. Versions follow [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [0.1.1] — 2026-12-03
+
+### Added · 新增
+
+- `docs/COMPATIBILITY.md` —— 安装 / 加载 / 调用三层的实测证据：环境表、逐工具验证、失败与边界、打包完整性、复现方法。此前 PR 描述引用了这个文件，但仓库里并不存在，现补上。
+- `docs/COMPATIBILITY.md` — real install / load / call evidence: environment table, per-tool verification, known failures and limits, package integrity, and reproduction steps. The PR description referenced this file before it existed; now added.
 
 ### Changed · 变更
 
